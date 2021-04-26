@@ -1,0 +1,1 @@
+# UpTrace a unique code for yourself or your business for safe contact tracing every time you visit a place, you scan your QR code and we automatically generate your information. 
