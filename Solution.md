@@ -3,4 +3,4 @@ User stories + Acceptance Criteria
 
 
 
-[Guide](https://github.com/Upfeat/UpTrace/wiki/Guide)
+### [Guide](https://github.com/Upfeat/UpTrace/wiki/Guide)
