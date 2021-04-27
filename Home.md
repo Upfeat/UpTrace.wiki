@@ -6,3 +6,5 @@ Welcome to the UpTrace wiki!
 
 ### [End User](https://github.com/Upfeat/UpTrace/wiki/End-Users)
 
+### [Developer Guide](https://github.com/Upfeat/UpTrace/wiki/Solution-Architecture)
+
