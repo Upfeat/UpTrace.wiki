@@ -6,7 +6,7 @@ Welcome to the UpTrace wiki!
 An open-source application for contact tracing for users (businesses) to track people's movement between defined places ie. within a building 
 
 
-### [End User](https://github.com/Upfeat/UpTrace/wiki/End-Users)
+### https://github.com/Upfeat/UpTrace/wiki/Users
 
 Describe how to use the app 
 
