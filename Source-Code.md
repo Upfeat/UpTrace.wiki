@@ -1,2 +1,2 @@
-Briefly describe how to get the source code
+Briefly describe code structure & how to get the source code
 
